@@ -1,0 +1,43 @@
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #ffffff;
+}
+
+.calc {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    gap: 8px;
+}
+
+.pantalla {
+    grid-column: span 4;
+    height: 60px;
+    font-size: 20px;
+    text-align: right;
+    padding: 10px;
+}
+
+button {
+    height: 60px;
+    font-size: 18px;
+    border: 1px solid #101111;
+    background: rgb(197, 179, 179);
+}
+
+.op {
+    background: rgb(241, 245, 12);
+    color: rgb(214, 11, 11);
+}
+
+.igual {
+    grid-row: span 2;
+    background: rgb(227, 243, 10);
+    color: rgb(203, 238, 6);
+}
+
+.cero {
+    grid-column: span 2;
+}
